@@ -1,14 +1,41 @@
-# VERSION CONTROL SYSTEM PRACTICAL ASSIGNMENT
+# Supply Chain ML Comparison: Group Project
 
-## Introduction:
-This  Practical Assignment emphasizes the application of version control concepts in the development and evaluation of machine learning models. The assignment is designed to enhance students’ practical understanding of collaborative software development, effective use of Git and GitHub workflows, and systematic model evaluation techniques.
+Group project for the Version Control practical (GitHub Collaboration & Pull Requests).
+We compare 9 classifiers, 7 regressors and a neural network (RNN) on the DataCo Global
+supply chain dataset (~180k orders) to predict fraud, late delivery, sales and order quantity.
 
-Through this project, students will demonstrate their ability to clone, run, modify, and manage machine learning code using a version control system. The assignment also introduces learners to the key differences between centralized/local and distributed version control systems, enabling them to appreciate modern collaborative development practices.
+Dataset: https://data.mendeley.com/datasets/8gx2fvg2k6/5 (CC BY 4.0)
 
-Additionally, students will implement and compare multiple machine learning models using a common dataset, evaluate their performance using appropriate metrics, and present their findings through clear documentation. This practical exercise builds essential skills in teamwork, version control, experimentation, and technical reporting, preparing students for real-world software development and data science projects.
+## Team and contributions
 
-This project aims to compare 9 popular machine learning classifiers and 7 regressors type machine learning models and measure their performance against neural network models to find out which machine learning model performs better. Since the dataset used is related to supply chain important parameters are identified and the machine learning models are trained with the dataset for detection of fraud transactions, late delivery of orders, sales revenue and quantity of products which customer orders. The machine learning classifiers used in this project are Logistic Regression,Linear Discriminant Analysis, Gaussian Naive Bayes, Support Vector Machines, k - Nearest Neighbors, Random Forest classification, Extra Trees classification,Extreme Gradient Boosting, Decision Tree classification for fraud detection and to predict late delivery on the basis accuracy,recall score and F1 score. The regression models used are Lasso, Ridge, Light Gradient boosting, Random Forest regression, Extreme Gradient Boosting regression, Decision Tree Regression, and Linear Regression to predict sales and quantity of the products required which are compared with mean absolute error (MAE) and root mean squareerror (RMSE).
+| Member | GitHub | Branch | Files | Issue / PR |
+|---|---|---|---|---|
+| NAME A | @username | `feature/classification` | `classification.py`, `classification_*_results.csv` | #1 / PR #__ |
+| NAME B | @username | `feature/regression` | `regression.py`, `regression_*_results.csv` | #2 / PR #__ |
+| NAME C | @username | `feature/rnn-comparison` | `rnn.py`, `final_comparison.md` | #3 / PR #__ |
 
-## Data Collection
-The dataset used in this project is maintained transparently with the Creative Commons 4.0 license by Fabian Constante, Fernando Silva,and António Pereira through the Mendeley data repository. The dataset consists of roughly 180k transactions from supply chains used by the company DataCo Global for 3 years. The dataset can be downloaded from:
-https://data.mendeley.com/datasets/8gx2fvg2k6/5
+## Workflow we followed
+
+1. `main` is protected by convention: nobody commits directly to it after the initial setup.
+2. Each member works on their own feature branch and adds their own files.
+3. Every change goes through a Pull Request with a description (see PR template).
+4. Each PR is reviewed by a teammate (A reviews C, B reviews A, C reviews B) and approved before merging.
+5. All merges are done through the GitHub UI, in this order: A, then B, then C.
+
+## How to run
+
+```bash
+pip install -r requirements.txt
+# download DataCoSupplyChainDataset.csv into this folder
+python classification.py
+python regression.py
+python rnn.py
+```
+
+## Results summary
+
+See `final_comparison.md`.
+
+## Notes on challenges
+
+(Fill in at the end: any merge conflicts, review changes requested, and how we resolved them.)
