@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Supply Chain ML Comparison: Group Project
 
 Group project for the Version Control practical (GitHub Collaboration & Pull Requests).
@@ -39,3 +40,6 @@ See `final_comparison.md`.
 ## Notes on challenges
 
 (Fill in at the end: any merge conflicts, review changes requested, and how we resolved them.)
+=======
+# APP4080grp5
+>>>>>>> 3ddc7b51750a183ae2e22702ca07b15c57c0dc0d
