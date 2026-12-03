@@ -11,9 +11,9 @@ Dataset: https://data.mendeley.com/datasets/8gx2fvg2k6/5 (CC BY 4.0)
 
 | Member | GitHub | Branch | Files | Issue / PR |
 |---|---|---|---|---|
-| NAME A | @username | `feature/classification` | `classification.py`, `classification_*_results.csv` | #1 / PR #__ |
-| NAME B | @username | `feature/regression` | `regression.py`, `regression_*_results.csv` | #2 / PR #__ |
-| NAME C | @username | `feature/rnn-comparison` | `rnn.py`, `final_comparison.md` | #3 / PR #__ |
+|Juliet Musyoki | @juliemusyoki | `feature/classification` | `classification.py`, `classification_*_results.csv` | #1 / PR #__ |
+|Anne Mirie | @magenta28 | `feature/regression` | `regression.py`, `regression_*_results.csv` | #2 / PR #__ |
+|Nicola Kodula | @nkodula | `feature/rnn-comparison` | `rnn.py`, `final_comparison.md` | #3 / PR #__ |
 
 ## Workflow we followed
 
@@ -39,7 +39,7 @@ See `final_comparison.md`.
 
 ## Notes on challenges
 
-(Fill in at the end: any merge conflicts, review changes requested, and how we resolved them.)
+(Fill in at the end: any merge conflicts, review changes requested and how we resolved them.)
 =======
 # APP4080grp5
 >>>>>>> 3ddc7b51750a183ae2e22702ca07b15c57c0dc0d
