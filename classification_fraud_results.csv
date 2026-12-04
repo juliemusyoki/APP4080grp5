@@ -1,0 +1,10 @@
+Model,Accuracy,Recall,F1
+Gaussian NB,0.979,1.0,0.6866
+Decision Tree,0.979,0.5652,0.5532
+LDA,0.977,0.4348,0.4651
+XGBoost,0.977,0.4348,0.4651
+Extra Trees,0.978,0.3478,0.4211
+Random Forest,0.979,0.2609,0.3636
+Logistic Regression,0.976,0.2174,0.2941
+SVM,0.977,0.0,0.0
+kNN,0.976,0.0,0.0
