@@ -76,29 +76,17 @@ Columns that would give away the answer are removed for each target (for example
 - Tree-based and boosted models are far better than the linear models (Lasso, Ridge, Linear Regression), whose sales MAE is about 45.7 and quantity MAE about 0.98 or higher.
 - **Caution:** errors this small for tree models, next to poor linear models, can be a sign that some remaining columns (for example discount amount and discount rate, or product/category identifiers) still reveal the target. We have not verified this, so the tree results may be too optimistic.
 
-## 3. Neural network / RNN (Part C)
 
-> TO BE COMPLETED by Part C after running `rnn.py`, which saves `rnn_results.csv`. Paste the real numbers below. Do not use estimated or invented values.
-
-| Task | Metric | RNN result | Best classical model (from sections 1 and 2) |
-|---|---|---|---|
-| Late delivery | F1 | ___ | Extra Trees (0.6858) |
-| Fraud detection | F1 | ___ | Gaussian NB (0.6866) |
-| Sales | RMSE | ___ | LightGBM (17.8006) |
-| Order quantity | RMSE | ___ | XGBoost (0.2794) |
-
-Write two or three sentences stating whether the RNN beat the classical models on each task, using the numbers above.
-
-## 4. Discussion
+## 3. Discussion
 - **Model families:** for regression, tree-based and boosted models clearly beat linear models. For late-delivery classification, many models performed similarly.
 - **Accuracy is misleading on imbalanced data:** the fraud table shows near-identical accuracy for models that catch fraud and models that catch none. Recall and F1 are the meaningful metrics there.
 - **Trade-offs:** Gaussian NB found every fraud case but raised many false alarms; Decision Trees are fast and easy to explain but can be unstable; SVM and kNN were the slowest to train.
 
-## 5. Limitations
+## 4. Limitations
 - Classification used a 5,000-row sample and a single train/test split, so rankings are noisy (especially fraud, with 23 test cases).
 - Default hyperparameters were used with little tuning, and no cross-validation.
 - Possible leakage in the regression features (see section 2) may make tree-model results look better than they would be in practice.
 - Tabular rows are not naturally sequences, so an RNN is not an ideal fit for this data.
 
-## 6. Conclusion
+## 5. Conclusion
 For predicting sales and order quantity, boosted and tree-based models were clearly the strongest. For late delivery, the classifiers were close, with Extra Trees slightly ahead. For fraud, accuracy was meaningless because of class imbalance, and Gaussian NB achieved the best F1 by catching every fraud case at the cost of false alarms. With more time we would use the full dataset for classification, tune hyperparameters, use cross-validation and double-check the regression features for leakage.
